@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>참고자료 창고</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <h1>📦 참고자료 창고</h1>
+      <input id="search" type="text" placeholder="검색..." autocomplete="off" />
+    </div>
+  </header>
+
+  <nav id="tabs"></nav>
+
+  <main id="grid">
+    <p class="empty">템플릿을 불러오는 중...</p>
+  </main>
+
+  <!-- 모달 -->
+  <div id="modal" class="hidden">
+    <div class="overlay" id="overlay"></div>
+    <div class="modal-box">
+      <button class="close-btn" id="close-btn">✕</button>
+      <div class="modal-thumb-wrap">
+        <img id="modal-img" src="" alt="" />
+        <div id="modal-no-img" class="no-thumb hidden">이미지 없음</div>
+      </div>
+      <div class="modal-body">
+        <span id="modal-category" class="tag"></span>
+        <h2 id="modal-title"></h2>
+
+        <div class="section" id="prompt-section">
+          <div class="section-header">
+            <span class="section-label">프롬프트</span>
+            <button class="btn-copy" id="copy-btn">복사하기</button>
+          </div>
+          <pre id="modal-prompt"></pre>
+        </div>
+
+        <div class="section" id="md-section">
+          <div class="section-header">
+            <span class="section-label">MD 파일</span>
+          </div>
+          <button class="btn-download" id="download-btn">⬇ MD 파일 다운로드</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast">복사했습니다!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
